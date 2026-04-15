@@ -1,0 +1,17 @@
+![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
+
+### Make it real.
+
+---
+## General Documentation for java package
+
+This documentation provides a comprehensive overview of the Java package, encompassing its core functionalities, usage examples, and advanced concepts. It serves as a guide for developers seeking to understand and utilize the package's capabilities effectively. The package includes classes like `Calculator` and `Example`, demonstrating various mathematical operations and user account validation techniques.
+
+## Table of Contents
+- [Calculator.md](Calculator.md)
+  - **Description:** This file details the functionality of the `Calculator` class, which provides a range of mathematical operations including addition, subtraction, multiplication, division, exponentiation, factorial calculation, greatest common divisor (GCD), least common multiple (LCM), and Reverse Polish Notation (RPN) expression evaluation. It also includes pseudo code illustrating the logic behind each operation.
+- [Example.md](Example.md)
+  - **Description:** This file demonstrates user account validation using a separate `UserRegistrationValidator` class. The `Example` class creates instances of `UserAccount`, validates them against predefined rules, and prints the validation results. It showcases basic object-oriented programming concepts like encapsulation, dependency injection, and error handling. 
+
+
+
